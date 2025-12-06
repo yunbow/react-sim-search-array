@@ -1,0 +1,89 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  background-color: var(--color-background);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.sectionTitle {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-foreground);
+  margin: 0;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--color-border);
+}
+
+.algorithmInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1rem;
+  background-color: var(--color-muted);
+  border-radius: var(--radius-md);
+}
+
+.description {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--color-foreground);
+  line-height: 1.5;
+}
+
+.complexity {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.complexityItem {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  font-size: 0.875rem;
+}
+
+.complexityLabel {
+  font-weight: 500;
+  color: var(--color-muted-foreground);
+}
+
+.complexityValue {
+  font-weight: 600;
+  color: var(--color-primary);
+  font-family: var(--font-mono);
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+.controlButton {
+  width: 100%;
+}
+
+.generateButton {
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .complexity {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .controls {
+    grid-template-columns: 1fr;
+  }
+}

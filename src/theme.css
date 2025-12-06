@@ -1,0 +1,76 @@
+:root {
+  /* Color Palette (OKLCH) */
+  --color-background: oklch(0.9842 0.0034 247.8575);
+  --color-foreground: oklch(0.2795 0.0368 260.0310);
+  --color-primary: oklch(0.5854 0.2041 277.1173);
+  --color-primary-foreground: oklch(0.9842 0.0034 247.8575);
+  --color-secondary: oklch(0.9276 0.0058 264.5313);
+  --color-secondary-foreground: oklch(0.2795 0.0368 260.0310);
+  --color-muted: oklch(0.9276 0.0058 264.5313);
+  --color-muted-foreground: oklch(0.5445 0.0204 263.6826);
+  --color-accent: oklch(0.9276 0.0058 264.5313);
+  --color-accent-foreground: oklch(0.2795 0.0368 260.0310);
+  --color-destructive: oklch(0.5767 0.2234 27.3254);
+  --color-destructive-foreground: oklch(0.9842 0.0034 247.8575);
+  --color-border: oklch(0.8961 0.0098 264.5313);
+  --color-input: oklch(0.8961 0.0098 264.5313);
+  --color-ring: oklch(0.5854 0.2041 277.1173);
+
+  /* Chart Colors */
+  --color-chart-1: oklch(0.6891 0.1746 142.5);
+  --color-chart-2: oklch(0.7533 0.1650 65.5);
+  --color-chart-3: oklch(0.5854 0.2041 277.1173);
+  --color-chart-4: oklch(0.8471 0.1990 95.8);
+  --color-chart-5: oklch(0.6368 0.2078 25.3313);
+
+  /* Sidebar Colors */
+  --color-sidebar-background: oklch(0.9842 0.0034 247.8575);
+  --color-sidebar-foreground: oklch(0.5445 0.0204 263.6826);
+  --color-sidebar-primary: oklch(0.2795 0.0368 260.0310);
+  --color-sidebar-primary-foreground: oklch(0.9842 0.0034 247.8575);
+  --color-sidebar-accent: oklch(0.9276 0.0058 264.5313);
+  --color-sidebar-accent-foreground: oklch(0.2795 0.0368 260.0310);
+  --color-sidebar-border: oklch(0.8961 0.0098 264.5313);
+  --color-sidebar-ring: oklch(0.5854 0.2041 277.1173);
+
+  /* Search-specific Colors */
+  --color-searching: oklch(0.5854 0.2041 277.1173);      /* Blue - currently being checked */
+  --color-found: oklch(0.6891 0.1746 142.5);             /* Green - target found */
+  --color-not-found: oklch(0.6368 0.2078 25.3313);       /* Red - search failed */
+  --color-skipped: oklch(0.7533 0.1650 65.5);            /* Orange - skipped in binary search */
+  --color-range: oklch(0.8471 0.1990 95.8);              /* Yellow - current search range */
+  --color-visited: oklch(0.9276 0.0058 264.5313);        /* Gray - already visited */
+
+  /* Typography */
+  --font-sans: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-serif: Merriweather, Georgia, Cambria, 'Times New Roman', Times, serif;
+  --font-mono: JetBrains Mono, 'Fira Code', 'Courier New', monospace;
+
+  /* Spacing & Radius */
+  --radius: 0.5rem;
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  /* Shadows */
+  --shadow-sm: 0px 4px 8px -1px hsl(0 0% 0% / 0.05),
+    0px 2px 4px -1px hsl(0 0% 0% / 0.06);
+  --shadow-md: 0px 4px 8px -1px hsl(0 0% 0% / 0.10),
+    0px 2px 4px -1px hsl(0 0% 0% / 0.06);
+  --shadow-lg: 0px 4px 8px -1px hsl(0 0% 0% / 0.10),
+    0px 2px 4px -2px hsl(0 0% 0% / 0.10);
+  --shadow-xl: 0px 20px 25px -5px hsl(0 0% 0% / 0.10),
+    0px 10px 10px -5px hsl(0 0% 0% / 0.04);
+  --shadow-2xl: 0px 25px 50px -12px hsl(0 0% 0% / 0.25);
+}
+
+* {
+  border-color: var(--color-border);
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+}
